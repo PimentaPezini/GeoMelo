@@ -1,0 +1,29 @@
+
+*{box-sizing:border-box;font-family:system-ui,Segoe UI,Roboto,Arial}
+body{margin:0;background:#0b1220;color:#e7eefc}
+#app{max-width:980px;margin:0 auto;padding:12px}
+h1{font-size:40px;margin:10px 0 0}
+.subtitle{opacity:.9;margin:2px 0 16px}
+.auth{display:flex;gap:16px;flex-wrap:wrap}
+.auth-card{background:#0f1a31;border:1px solid #22304f;border-radius:14px;padding:12px;flex:1;min-width:260px}
+.auth-card h2{margin:0 0 8px}
+.auth-card input{width:100%;padding:10px;border-radius:10px;border:1px solid #31456f;background:#0b1730;color:#e7eefc;margin-bottom:8px}
+button{border:0;border-radius:12px;padding:10px 16px;background:#1e2b4d;color:#e7eefc;cursor:pointer;transition:.2s transform ease}
+button:hover{transform:translateY(-1px)}
+button.primary{background:#3a66ff}
+button:disabled{opacity:.5;cursor:not-allowed}
+#menu{text-align:center}
+.menu-actions{margin-top:12px;display:flex;gap:10px;justify-content:center}
+#status{min-height:18px;margin-top:8px;opacity:.9}
+#hud{position:relative;display:flex;justify-content:space-between;align-items:center;margin:8px 0;padding:8px 12px;background:#0f1a31;border:1px solid #22304f;border-radius:12px}
+#hud span{margin-right:12px}
+.hidden{display:none}
+#game{width:100%;background:#000;border:2px solid #22304f;border-radius:12px}
+.card{background:#0f1a31;border:1px solid #22304f;border-radius:14px;padding:16px;margin-top:12px}
+#quiz h2{margin-top:0}
+#quiz-body .q{margin-bottom:12px}
+#quiz-body .opt{display:block;margin:6px 0;padding:8px;border:1px solid #31456f;border-radius:10px;background:#0b1730;cursor:pointer}
+#quiz-body .opt:hover{outline:2px solid #3a66ff}
+#quiz-next{margin-top:8px}
+#modal{text-align:center}
+#modal h2{margin-top:0}

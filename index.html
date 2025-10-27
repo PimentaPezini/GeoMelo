@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>MapaMania </title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="app">
+    <div id="menu">
+      <h1>MapaMania</h1>
+      <p class="subtitle">Aventura geográfica </p>
+      <div class="auth">
+        <div class="auth-card">
+          <h2>Entrar</h2>
+          <input id="login_user" type="text" placeholder="Usuário"/>
+          <input id="login_pass" type="password" placeholder="Senha"/>
+          <button id="btn_login">Login</button>
+        </div>
+        <div class="auth-card">
+          <h2>Cadastrar</h2>
+          <input id="reg_user" type="text" placeholder="Novo usuário"/>
+          <input id="reg_pass" type="password" placeholder="Nova senha"/>
+          <button id="btn_register">Criar conta</button>
+        </div>
+      </div>
+      <div class="menu-actions">
+        <button id="btn_play" class="primary" disabled>Jogar</button>
+        <button id="btn_reset">Trocar usuário</button>
+      </div>
+      <p id="status"></p>
+    </div>
+
+    <div id="hud" class="hidden">
+      <div class="hud-left">
+        <span id="hud-user"></span>
+        <span id="hud-level"></span>
+      </div>
+      <div class="hud-right">
+        <span>Pontos: <b id="hud-score">0</b></span>
+        <span>Vidas: <b id="hud-lives">3</b></span>
+      </div>
+    </div>
+
+    <canvas id="game" width="900" height="506" class="hidden"></canvas>
+
+    <div id="quiz" class="hidden card">
+      <h2 id="quiz-title">Quiz</h2>
+      <div id="quiz-body"></div>
+      <button id="quiz-next" class="primary">Responder</button>
+      <p id="quiz-progress"></p>
+    </div>
+
+    <div id="modal" class="hidden card"></div>
+  </div>
+
+  <script>
+  window.QUESTION_BANK = {"norte": [{"q": "Qual é o maior bioma presente na Região Norte?", "a": ["Amazônia", "Cerrado", "Caatinga", "Pantanal"], "c": 0}, {"q": "Qual grande rio corta a Região Norte?", "a": ["São Francisco", "Paraná", "Amazonas", "Tietê"], "c": 2}, {"q": "Um estado da Região Norte é:", "a": ["Bahia", "Pará", "São Paulo", "Santa Catarina"], "c": 1}, {"q": "Clima predominante na Região Norte:", "a": ["Semiárido", "Temperado", "Equatorial", "Subtropical"], "c": 2}], "nordeste": [{"q": "Clima típico do Sertão Nordestino:", "a": ["Semiárido", "Equatorial", "Temperado", "Polar"], "c": 0}, {"q": "Estado com forte tradição de frevo e maracatu:", "a": ["Piauí", "Pernambuco", "Sergipe", "Maranhão"], "c": 1}, {"q": "Principal rio que cruza o sertão:", "a": ["Tietê", "São Francisco", "Paraná", "Uruguai"], "c": 1}, {"q": "Uma capital do Nordeste:", "a": ["Salvador", "Curitiba", "Porto Alegre", "Vitória"], "c": 0}], "centro_oeste": [{"q": "Bioma presente no Centro-Oeste:", "a": ["Pampa", "Mata Atlântica", "Cerrado", "Caatinga"], "c": 2}, {"q": "Planície alagada famosa:", "a": ["Pantanal", "Lençóis Maranhenses", "Serra do Mar", "Chapada dos Veadeiros"], "c": 0}, {"q": "Capital federal do Brasil:", "a": ["Rio de Janeiro", "São Paulo", "Belo Horizonte", "Brasília"], "c": 3}], "sudeste": [{"q": "Maior metrópole do Sudeste:", "a": ["Belo Horizonte", "São Paulo", "Vitória", "Campinas"], "c": 1}, {"q": "Bioma que aparece no Sudeste:", "a": ["Amazônia", "Mata Atlântica", "Pampa", "Caatinga"], "c": 1}, {"q": "Cidade famosa pelo Cristo Redentor:", "a": ["Rio de Janeiro", "São Paulo", "Vitória", "Juiz de Fora"], "c": 0}], "sul": [{"q": "Clima comum no Sul:", "a": ["Polar", "Subtropical", "Equatorial", "Desértico"], "c": 1}, {"q": "Bioma típico do Sul:", "a": ["Pampa", "Caatinga", "Amazônia", "Pantanal"], "c": 0}, {"q": "Árvore símbolo da região:", "a": ["Araucária", "Carnaúba", "Açaí", "Buriti"], "c": 0}]};
+  </script>
+  <script src="main.js"></script>
+</body>
+</html>
